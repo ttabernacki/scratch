@@ -1,3 +1,63 @@
 21 features
 train (224041, 4)
 it 0: t=1.000e+00
+   held-out 1505964: violations 87
+it 1: t=1.000e+00
+   held-out 1504355: violations 105
+it 2: t=1.000e+00
+   held-out 1507246: violations 9
+it 3: t=1.000e+00
+   held-out 1507292: violations 113
+it 4: t=1.000e+00
+   held-out 1506274: violations 66
+it 5: t=1.000e+00
+   held-out 1506148: violations 40
+it 6: t=1.000e+00
+   held-out 1506816: violations 144
+it 7: t=1.000e+00
+   held-out 1505959: violations 68
+it 8: t=1.000e+00
+   held-out 1505792: violations 46
+it 9: t=1.000e+00
+   held-out 1505577: violations 36
+it 10: t=1.000e+00
+   held-out 1507840: violations 39
+it 11: t=1.000e+00
+   held-out 1506004: violations 29
+it 12: t=1.000e+00
+   held-out 1507520: violations 54
+it 13: t=1.000e+00
+   held-out 1506987: violations 15
+it 14: t=1.000e+00
+   held-out 1506600: violations 2562
+it 15: t=1.000e+00
+   held-out 1505855: violations 5
+it 16: t=1.000e+00
+   held-out 1506554: violations 8
+it 17: t=1.000e+00
+   held-out 1506256: violations 28
+it 18: t=1.000e+00
+   held-out 1505326: violations 11
+it 19: t=1.000e+00
+   held-out 1508799: violations 11
+it 20: t=1.000e+00
+   held-out 1505308: violations 14
+it 21: t=1.000e+00
+   held-out 1505383: violations 1
+it 22: t=1.000e+00
+   held-out 1505446: violations 1
+it 23: t=1.000e+00
+   held-out 1507326: violations 5
+it 24: t=1.000e+00
+   held-out 1505328: violations 15
+it 25: t=1.000e+00
+   held-out 1507171: violations 22
+it 26: t=1.000e+00
+   held-out 1504765: violations 14
+it 27: t=1.000e+00
+   held-out 1506205: violations 5
+it 28: t=1.000e+00
+   held-out 1505971: violations 1
+it 29: t=1.000e+00
+   held-out 1506709: violations 0
+{'lnU': np.float64(-3.020461), 'lnI': np.float64(-0.000576), 'U': np.float64(-975.026649), 'I': np.float64(5644.793923), 'E': np.float64(7.966037), 'V': np.float64(-227.539432), 'lnV': np.float64(-0.0), 'lnE1': np.float64(-8.909773), 'E2': np.float64(-0.264241), 'V2': np.float64(881.314404), 'UE': np.float64(-124.593813), 'IE': np.float64(52.44973), 'UV': np.float64(8942.589556), 'IV': np.float64(-139.519775), 'EV': np.float64(-12.985747), 'U2': np.float64(4721.64022), 'I2': np.float64(100000.0), 'UI': np.float64(4567.778751), 'IE2': np.float64(2.606596), 'UE2': np.float64(3.770205), 'EV2': np.float64(0.96303), 'E2V': np.float64(0.033512), 'E3': np.float64(0.014097)}

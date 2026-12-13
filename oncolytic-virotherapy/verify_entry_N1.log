@@ -1,0 +1,23 @@
+P* = [2.15871343e-03 7.16720328e-05 8.62047542e-01 1.35722072e-01]
+(A) local: lambda_min(-(MA+A^TM))>=1.0000e+00, |M|<=3.2781e+00, C<=3.3476e+00 -> ball |h|<4.5107e-02; level r=1.2300e-04
+compiled 0.20736122131347656 s
+D2: I<= 1.02, U+I<= 1.02, rho<= 62.7683, E<= 12280.49, V in [0.134648,13.5170]
+processed 1 stack 2 {'infeasible': np.int64(0), 'inK': np.int64(0), 'neg': np.int64(0), 'tiny': 0} 0s
+processed 3 stack 4 {'infeasible': np.int64(0), 'inK': np.int64(0), 'neg': np.int64(0), 'tiny': 0} 0s
+processed 7 stack 8 {'infeasible': np.int64(0), 'inK': np.int64(0), 'neg': np.int64(0), 'tiny': 0} 0s
+processed 15 stack 16 {'infeasible': np.int64(0), 'inK': np.int64(0), 'neg': np.int64(0), 'tiny': 0} 0s
+processed 31 stack 32 {'infeasible': np.int64(0), 'inK': np.int64(0), 'neg': np.int64(0), 'tiny': 0} 0s
+processed 63 stack 64 {'infeasible': np.int64(0), 'inK': np.int64(0), 'neg': np.int64(0), 'tiny': 0} 0s
+processed 127 stack 124 {'infeasible': np.int64(0), 'inK': np.int64(0), 'neg': np.int64(2), 'tiny': 0} 0s
+processed 251 stack 222 {'infeasible': np.int64(0), 'inK': np.int64(0), 'neg': np.int64(15), 'tiny': 0} 0s
+processed 473 stack 412 {'infeasible': np.int64(2), 'inK': np.int64(0), 'neg': np.int64(29), 'tiny': 0} 0s
+processed 885 stack 788 {'infeasible': np.int64(4), 'inK': np.int64(0), 'neg': np.int64(45), 'tiny': 0} 0s
+processed 1673 stack 1488 {'infeasible': np.int64(8), 'inK': np.int64(0), 'neg': np.int64(85), 'tiny': 0} 0s
+processed 3161 stack 2716 {'infeasible': np.int64(8), 'inK': np.int64(0), 'neg': np.int64(215), 'tiny': 0} 0s
+processed 5877 stack 4732 {'infeasible': np.int64(16), 'inK': np.int64(0), 'neg': np.int64(557), 'tiny': 0} 1s
+processed 10609 stack 7676 {'infeasible': np.int64(72), 'inK': np.int64(7), 'neg': np.int64(1388), 'tiny': 0} 1s
+processed 18285 stack 12882 {'infeasible': np.int64(152), 'inK': np.int64(27), 'neg': np.int64(2523), 'tiny': 0} 1s
+processed 31167 stack 20424 {'infeasible': np.int64(251), 'inK': np.int64(52), 'neg': np.int64(5069), 'tiny': 0} 2s
+processed 51591 stack 33486 {'infeasible': np.int64(393), 'inK': np.int64(82), 'neg': np.int64(8578), 'tiny': 0} 3s
+processed 85077 stack 55812 {'infeasible': np.int64(736), 'inK': np.int64(129), 'neg': np.int64(13768), 'tiny': 0} 4s
+processed 140889 stack 87930 {'infeasible': np.int64(1602), 'inK': np.int64(233), 'neg': np.int64(24645), 'tiny': 0} 8s
