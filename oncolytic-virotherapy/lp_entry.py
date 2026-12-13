@@ -22,6 +22,13 @@ def wide(n):
     U_=10**rng.uniform(-300,0,n); kap=Vmin/(2*(dI+1)); I_=np.minimum(1-U_,kap*U_*10**rng.uniform(0,300,n)); E_=np.where(rng.random(n)<.5,10**rng.uniform(-8,np.log10(Emax),n),rng.uniform(0,Emax,n))
     V_=np.where(rng.random(n)<.5,Vmin+10**rng.uniform(-8,np.log10(Vmax-Vmin),n),rng.uniform(Vmin,Vmax,n))
     S=np.column_stack([U_,I_,E_,V_]); return S[Wfun(S)>Lk-0.5]
+def boxsamp(n,Imax=1.001):
+    kap=Vmin/(2*(dI+1)); lo=[0,0,0,Vmin]; hi=[Imax,1/kap,Emax,Vmax]; S=np.empty((n,4))
+    for k in range(4):
+        u=rng.uniform(lo[k],hi[k],n); lg=np.exp(rng.uniform(np.log(max(lo[k],1e-14*hi[k])),np.log(hi[k]),n)); S[:,k]=np.where(rng.random(n)<.5,u,lg)
+    S=S[(S[:,1]*S[:,0]+S[:,0])<=Imax]; X=np.column_stack([S[:,1]*S[:,0],S[:,0],S[:,2],S[:,3]])
+    X=X[(X[:,0]>0)&(X[:,1]>0)]
+    return X[Wfun(X)>Lk-0.5]
 def traj(n):
     out=[]
     for k in range(n):
@@ -33,14 +40,14 @@ def traj(n):
         Xs=np.vstack([np.exp(Y[0]),np.exp(Y[1]),Y[2],Y[3]]).T; out.append(Xs[Wfun(Xs)>Lk-0.5])
     return np.vstack(out)
 def M_of(S): return np.array(dcand(S.T),dtype=float).T
-S=np.vstack([wide(200000),traj(100)]); print("train",S.shape,flush=True)
+S=np.vstack([wide(200000),boxsamp(300000),traj(100)]); print("train",S.shape,flush=True)
 for it in range(int(sys.argv[4]) if len(sys.argv)>4 else 8):
     M=M_of(S); ok=np.all(np.isfinite(M),1); M=M[ok]
     nr=np.linalg.norm(M,axis=1); A=np.hstack([M/nr[:,None],1/nr[:,None]])
     cc=np.zeros(len(nm)+1); cc[-1]=-1
     res=linprog(cc,A_ub=A,b_ub=np.zeros(len(M)),bounds=[(-1e5,1e5)]*len(nm)+[(None,1)],method='highs')
     w2,t=res.x[:-1],res.x[-1]; print(f"it {it}: t={t:.3e}",flush=True)
-    T2=np.vstack([wide(1500000),traj(30)]); d=M_of(T2)@w2; bad=~(d<-0.5*t)
+    T2=np.vstack([wide(800000),boxsamp(1200000),traj(30)]); d=M_of(T2)@w2; bad=~(d<-0.5*t)
     print(f"   held-out {len(T2)}: violations {bad.sum()}",flush=True)
     if bad.sum()==0: break
     S=np.vstack([S,T2[bad][:5000]]); np.save("lpw2_entry_r.npy",w2)

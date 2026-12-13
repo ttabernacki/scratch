@@ -21,3 +21,6 @@ processed 31167 stack 20424 {'infeasible': np.int64(251), 'inK': np.int64(52), '
 processed 51591 stack 33486 {'infeasible': np.int64(393), 'inK': np.int64(82), 'neg': np.int64(8578), 'tiny': 0} 3s
 processed 85077 stack 55812 {'infeasible': np.int64(736), 'inK': np.int64(129), 'neg': np.int64(13768), 'tiny': 0} 4s
 processed 140889 stack 87930 {'infeasible': np.int64(1602), 'inK': np.int64(233), 'neg': np.int64(24645), 'tiny': 0} 8s
+processed 2145983 stack 675340 {'infeasible': np.int64(9834), 'inK': np.int64(4673), 'neg': np.int64(720815), 'tiny': 0} 111s
+processed 4145983 stack 1893940 {'infeasible': np.int64(10356), 'inK': np.int64(13421), 'neg': np.int64(1102245), 'tiny': 0} 199s
+processed 6145983 stack 3834554 {'infeasible': np.int64(10356), 'inK': np.int64(14446), 'neg': np.int64(1130913), 'tiny': 0} 292s
