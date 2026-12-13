@@ -1,2 +1,84 @@
 21 features
 train (430450, 4)
+it 0: t=1.000e+00
+   held-out 1647859: violations 95
+it 1: t=1.000e+00
+   held-out 1648178: violations 141
+it 2: t=1.000e+00
+   held-out 1646072: violations 69
+it 3: t=1.000e+00
+   held-out 1648018: violations 65
+it 4: t=1.000e+00
+   held-out 1647306: violations 30
+it 5: t=1.000e+00
+   held-out 1646402: violations 46
+it 6: t=1.000e+00
+   held-out 1648893: violations 2528
+it 7: t=1.000e+00
+   held-out 1648944: violations 40
+it 8: t=1.000e+00
+   held-out 1648771: violations 85
+it 9: t=1.000e+00
+   held-out 1649331: violations 30
+it 10: t=1.000e+00
+   held-out 1646163: violations 81
+it 11: t=1.000e+00
+   held-out 1647217: violations 94
+it 12: t=1.000e+00
+   held-out 1647189: violations 82
+it 13: t=1.000e+00
+   held-out 1644745: violations 75
+it 14: t=1.000e+00
+   held-out 1646665: violations 18
+it 15: t=1.000e+00
+   held-out 1649312: violations 52
+it 16: t=1.000e+00
+   held-out 1646624: violations 39
+it 17: t=1.000e+00
+   held-out 1647848: violations 39
+it 18: t=1.000e+00
+   held-out 1648244: violations 52
+it 19: t=1.000e+00
+   held-out 1647476: violations 48
+it 20: t=1.000e+00
+   held-out 1645977: violations 47
+it 21: t=1.000e+00
+   held-out 1648664: violations 60
+it 22: t=1.000e+00
+   held-out 1647726: violations 64
+it 23: t=1.000e+00
+   held-out 1645827: violations 35
+it 24: t=1.000e+00
+   held-out 1647544: violations 24
+it 25: t=1.000e+00
+   held-out 1647019: violations 54
+it 26: t=1.000e+00
+   held-out 1646095: violations 14
+it 27: t=1.000e+00
+   held-out 1647022: violations 37
+it 28: t=1.000e+00
+   held-out 1649619: violations 36
+it 29: t=1.000e+00
+   held-out 1645679: violations 50
+it 30: t=1.000e+00
+   held-out 1646680: violations 30
+it 31: t=1.000e+00
+   held-out 1645954: violations 58
+it 32: t=1.000e+00
+   held-out 1648749: violations 45
+it 33: t=1.000e+00
+   held-out 1647516: violations 74
+it 34: t=1.000e+00
+   held-out 1648087: violations 52
+it 35: t=1.000e+00
+   held-out 1644966: violations 29
+it 36: t=1.000e+00
+   held-out 1646393: violations 32
+it 37: t=1.000e+00
+   held-out 1648403: violations 44
+it 38: t=1.000e+00
+   held-out 1647033: violations 18
+it 39: t=1.000e+00
+   held-out 1647633: violations 13
+{'lnU': np.float64(-1.684809), 'lnI': np.float64(0.000297), 'U': np.float64(-728.48684), 'I': np.float64(5351.257538), 'E': np.float64(3.094625), 'V': np.float64(0.248197), 'lnV': np.float64(0.003071), 'lnE1': np.float64(-3.585868), 'E2': np.float64(-100000.0), 'V2': np.float64(-99999.997404), 'UE': np.float64(-100000.0), 'IE': np.float64(-99915.652921), 'UV': np.float64(-95241.337137), 'IV': np.float64(-100000.0), 'EV': np.float64(-100000.0), 'U2': np.float64(-90025.624363), 'I2': np.float64(66521.67562), 'UI': np.float64(-53826.386733), 'IE2': np.float64(-99999.934147), 'UE2': np.float64(-99984.689384), 'EV2': np.float64(-99999.999498), 'E2V': np.float64(-99999.999241), 'V3': np.float64(-99999.999551), 'E3': np.float64(-99999.99991), 'm_UU': np.float64(100000.0), 'm_UI': np.float64(100000.0), 'm_UE': np.float64(99812.807122), 'm_UV': np.float64(100000.0), 'm_II': np.float64(100000.0), 'm_IE': np.float64(100000.0), 'm_IV': np.float64(99860.87982), 'm_EE': np.float64(99999.979441), 'm_EV': np.float64(99999.957151), 'm_VV': np.float64(100000.0), 'm_UUU': np.float64(6032.892469), 'm_UUI': np.float64(-15011.725745), 'm_UUE': np.float64(177.529078), 'm_UUV': np.float64(-3780.954289), 'm_UII': np.float64(100000.0), 'm_UIE': np.float64(-476.28612), 'm_UIV': np.float64(-2910.508653), 'm_UEE': np.float64(100000.0), 'm_UEV': np.float64(32.289451), 'm_UVV': np.float64(3567.29379), 'm_III': np.float64(-100000.0), 'm_IIE': np.float64(-68.873265), 'm_IIV': np.float64(-679.487732), 'm_IEE': np.float64(100000.0), 'm_IEV': np.float64(-0.801664), 'm_IVV': np.float64(1.771079), 'm_EEE': np.float64(100000.0), 'm_EEV': np.float64(100000.0), 'm_EVV': np.float64(100000.0), 'm_VVV': np.float64(100000.0), 'lnUI': np.float64(0.000447)}
+names ['lnU', 'lnI', 'U', 'I', 'E', 'V', 'lnV', 'lnE1', 'E2', 'V2', 'UE', 'IE', 'UV', 'IV', 'EV', 'U2', 'I2', 'UI', 'IE2', 'UE2', 'EV2', 'E2V', 'V3', 'E3', 'm_UU', 'm_UI', 'm_UE', 'm_UV', 'm_II', 'm_IE', 'm_IV', 'm_EE', 'm_EV', 'm_VV', 'm_UUU', 'm_UUI', 'm_UUE', 'm_UUV', 'm_UII', 'm_UIE', 'm_UIV', 'm_UEE', 'm_UEV', 'm_UVV', 'm_III', 'm_IIE', 'm_IIV', 'm_IEE', 'm_IEV', 'm_IVV', 'm_EEE', 'm_EEV', 'm_EVV', 'm_VVV', 'lnUI']
