@@ -38,7 +38,7 @@ for it in range(int(sys.argv[4]) if len(sys.argv)>4 else 8):
     M=M_of(S); ok=np.all(np.isfinite(M),1); M=M[ok]
     nr=np.linalg.norm(M,axis=1); A=np.hstack([M/nr[:,None],1/nr[:,None]])
     cc=np.zeros(len(nm)+1); cc[-1]=-1
-    res=linprog(cc,A_ub=A,b_ub=np.zeros(len(M)),bounds=[(-1,1)]*len(nm)+[(None,1)],method='highs')
+    res=linprog(cc,A_ub=A,b_ub=np.zeros(len(M)),bounds=[(-1e5,1e5)]*len(nm)+[(None,1)],method='highs')
     w2,t=res.x[:-1],res.x[-1]; print(f"it {it}: t={t:.3e}",flush=True)
     T2=np.vstack([wide(1500000),traj(30)]); d=M_of(T2)@w2; bad=~(d<-0.5*t)
     print(f"   held-out {len(T2)}: violations {bad.sum()}",flush=True)
