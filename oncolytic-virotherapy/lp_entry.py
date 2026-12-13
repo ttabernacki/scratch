@@ -11,13 +11,15 @@ Emax=c/dE*1.001; Vmax=(N+al*dI)/dV*1.001; Vmin=N/dV
 lnU,lnI=sp.log(U),sp.log(I)
 cand={'lnU':lnU,'lnI':lnI,'U':U,'I':I,'E':E,'V':V,'lnV':sp.log(V),'lnE1':sp.log(1+E),
       'E2':E**2,'V2':V**2,'UE':U*E,'IE':I*E,'UV':U*V,'IV':I*V,'EV':E*V,'U2':U**2,'I2':I**2,'UI':U*I,
-      'lnUE':lnU*E,'lnIE':lnI*E,'lnUV':lnU*V,'lnIV':lnI*V,'lnU_lnI':lnU*lnI,'lnU2':lnU**2,'lnI2':lnI**2}
+      'IE2':I*E**2,'UE2':U*E**2,'EV2':E*V**2,'E2V':E**2*V,'V3':V**3,'E3':E**3}
+if len(sys.argv)>5 and sys.argv[5]=='full':
+    cand.update({'lnUE':lnU*E,'lnIE':lnI*E,'lnUV':lnU*V,'lnIV':lnI*V,'lnU_lnI':lnU*lnI,'lnU2':lnU**2,'lnI2':lnI**2})
 nm=list(cand); f=[U*(1-I-U-V-E), U*V-g*I*E-dI*I, c*I-dE*E, N+al*dI*I-dV*V]
 dcand=sp.lambdify([X],[sp.simplify(sum(sp.diff(cand[n],X[k])*f[k] for k in range(4))) for n in nm],'numpy')
 vcand=sp.lambdify([X],[cand[n] for n in nm],'numpy')
 rng=np.random.default_rng(int(sys.argv[3]) if len(sys.argv)>3 else 0)
 def wide(n):
-    U_=10**rng.uniform(-40,0,n); I_=10**rng.uniform(-40,0,n)*(1-U_); E_=np.where(rng.random(n)<.5,10**rng.uniform(-8,np.log10(Emax),n),rng.uniform(0,Emax,n))
+    U_=10**rng.uniform(-300,0,n); kap=Vmin/(2*(dI+1)); I_=np.minimum(1-U_,kap*U_*10**rng.uniform(0,300,n)); E_=np.where(rng.random(n)<.5,10**rng.uniform(-8,np.log10(Emax),n),rng.uniform(0,Emax,n))
     V_=np.where(rng.random(n)<.5,Vmin+10**rng.uniform(-8,np.log10(Vmax-Vmin),n),rng.uniform(Vmin,Vmax,n))
     S=np.column_stack([U_,I_,E_,V_]); return S[Wfun(S)>Lk-0.5]
 def traj(n):
@@ -41,6 +43,6 @@ for it in range(int(sys.argv[4]) if len(sys.argv)>4 else 8):
     T2=np.vstack([wide(1500000),traj(30)]); d=M_of(T2)@w2; bad=~(d<-0.5*t)
     print(f"   held-out {len(T2)}: violations {bad.sum()}",flush=True)
     if bad.sum()==0: break
-    S=np.vstack([S,T2[bad][:5000]]); np.save("lpw2_entry.npy",w2)
+    S=np.vstack([S,T2[bad][:5000]]); np.save("lpw2_entry_r.npy",w2)
 print({n:round(x,6) for n,x in zip(nm,w2) if abs(x)>1e-7})
-np.save('lpw2_entry.npy',w2)
+np.save('lpw2_entry_r.npy',w2)

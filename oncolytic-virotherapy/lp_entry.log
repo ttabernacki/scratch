@@ -2,3 +2,24 @@
 train (212547, 4)
 it 0: t=6.374e-04
    held-out 1492073: violations 84
+it 1: t=5.159e-04
+   held-out 1489842: violations 132
+it 2: t=5.037e-04
+   held-out 1492159: violations 98
+it 3: t=4.870e-04
+   held-out 1492311: violations 28
+it 4: t=4.786e-04
+   held-out 1491943: violations 174
+it 5: t=4.607e-04
+   held-out 1490911: violations 135
+it 6: t=4.575e-04
+   held-out 1491406: violations 3
+it 7: t=4.559e-04
+   held-out 1491067: violations 10
+it 8: t=4.528e-04
+   held-out 1490782: violations 43
+it 9: t=4.399e-04
+   held-out 1492714: violations 3
+it 10: t=4.326e-04
+   held-out 1491567: violations 0
+{'lnU': np.float64(-0.000716), 'lnI': np.float64(0.001065), 'U': np.float64(0.030762), 'I': np.float64(1.0), 'E': np.float64(0.00045), 'V': np.float64(-0.028416), 'lnV': np.float64(-0.003364), 'lnE1': np.float64(-0.001578), 'E2': np.float64(4.7e-05), 'V2': np.float64(0.138869), 'UE': np.float64(-7.5e-05), 'IE': np.float64(0.003094), 'UV': np.float64(0.001556), 'IV': np.float64(-0.255161), 'EV': np.float64(-0.002389), 'U2': np.float64(0.048896), 'I2': np.float64(1.0), 'UI': np.float64(-0.48814), 'lnUE': np.float64(8e-06), 'lnIE': np.float64(-5.4e-05), 'lnUV': np.float64(-0.001443), 'lnIV': np.float64(-0.000236), 'lnU_lnI': np.float64(-0.000353), 'lnU2': np.float64(0.000205), 'lnI2': np.float64(0.000177)}
