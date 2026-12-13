@@ -1,2 +1,83 @@
 21 features
 train (430450, 4)
+it 0: t=1.000e+00
+   held-out 1647859: violations 61
+it 1: t=1.000e+00
+   held-out 1648178: violations 50
+it 2: t=1.000e+00
+   held-out 1646072: violations 27
+it 3: t=1.000e+00
+   held-out 1648018: violations 29
+it 4: t=1.000e+00
+   held-out 1647306: violations 145
+it 5: t=1.000e+00
+   held-out 1646402: violations 40
+it 6: t=1.000e+00
+   held-out 1648893: violations 15
+it 7: t=1.000e+00
+   held-out 1648944: violations 15
+it 8: t=1.000e+00
+   held-out 1648771: violations 11
+it 9: t=1.000e+00
+   held-out 1649331: violations 7
+it 10: t=1.000e+00
+   held-out 1646163: violations 59
+it 11: t=1.000e+00
+   held-out 1647217: violations 15
+it 12: t=1.000e+00
+   held-out 1647189: violations 35
+it 13: t=1.000e+00
+   held-out 1644745: violations 21
+it 14: t=1.000e+00
+   held-out 1646665: violations 10
+it 15: t=1.000e+00
+   held-out 1649312: violations 15
+it 16: t=1.000e+00
+   held-out 1646624: violations 12
+it 17: t=1.000e+00
+   held-out 1647848: violations 9
+it 18: t=1.000e+00
+   held-out 1648244: violations 3
+it 19: t=1.000e+00
+   held-out 1647476: violations 25
+it 20: t=1.000e+00
+   held-out 1645977: violations 25
+it 21: t=1.000e+00
+   held-out 1648664: violations 1
+it 22: t=1.000e+00
+   held-out 1647726: violations 8
+it 23: t=1.000e+00
+   held-out 1645827: violations 8
+it 24: t=1.000e+00
+   held-out 1647544: violations 7
+it 25: t=1.000e+00
+   held-out 1647019: violations 8
+it 26: t=1.000e+00
+   held-out 1646095: violations 32
+it 27: t=1.000e+00
+   held-out 1647022: violations 19
+it 28: t=1.000e+00
+   held-out 1649619: violations 8
+it 29: t=1.000e+00
+   held-out 1645679: violations 13
+it 30: t=1.000e+00
+   held-out 1646680: violations 6
+it 31: t=1.000e+00
+   held-out 1645954: violations 1
+it 32: t=1.000e+00
+   held-out 1648749: violations 3
+it 33: t=1.000e+00
+   held-out 1647516: violations 23
+it 34: t=1.000e+00
+   held-out 1648087: violations 20
+it 35: t=1.000e+00
+   held-out 1644966: violations 10
+it 36: t=1.000e+00
+   held-out 1646393: violations 13
+it 37: t=1.000e+00
+   held-out 1648403: violations 6
+it 38: t=1.000e+00
+   held-out 1647033: violations 19
+it 39: t=1.000e+00
+   held-out 1647633: violations 12
+{'lnU': np.float64(-4.793245), 'lnI': np.float64(0.007195), 'U': np.float64(985.654919), 'I': np.float64(9759.49879), 'E': np.float64(11.664726), 'V': np.float64(601.162778), 'lnV': np.float64(-72.844861), 'lnE1': np.float64(-16.462103), 'E2': np.float64(-0.246264), 'V2': np.float64(-219.958113), 'UE': np.float64(-294.172309), 'IE': np.float64(45.030449), 'UV': np.float64(-403.444649), 'IV': np.float64(1488.181366), 'EV': np.float64(-10.472414), 'U2': np.float64(21891.189666), 'I2': np.float64(100000.0), 'UI': np.float64(36348.942065), 'IE2': np.float64(0.278727), 'UE2': np.float64(15.044814), 'EV2': np.float64(0.872229), 'E2V': np.float64(0.027623), 'V3': np.float64(47.403272), 'E3': np.float64(0.007871)}
