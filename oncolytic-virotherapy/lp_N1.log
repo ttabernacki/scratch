@@ -1,1 +1,14 @@
 66 features
+iter 0 n 90000 t= 8.997227695710429e-08
+   bad counts on remaining test sets: [np.int64(14), np.int64(6), np.int64(9), np.int64(13), np.int64(12), np.int64(12)]
+iter 1 n 90014 t= 8.923340724153141e-08
+   bad counts on remaining test sets: [np.int64(7), np.int64(4), np.int64(8), np.int64(8), np.int64(14)]
+iter 2 n 90021 t= 8.696681897358481e-08
+   bad counts on remaining test sets: [np.int64(16), np.int64(10), np.int64(11), np.int64(14)]
+iter 3 n 90037 t= 8.714683041249947e-08
+   bad counts on remaining test sets: [np.int64(8), np.int64(7), np.int64(14)]
+iter 4 n 90045 t= 8.801019544661891e-08
+   bad counts on remaining test sets: [np.int64(5), np.int64(8)]
+iter 5 n 90050 t= 8.799575634907321e-08
+   bad counts on remaining test sets: [np.int64(9)]
+names ['vol1', 'vol2', 'vol4', 'L1*L1', 'L1*L2', 'L1*e', 'L1*v', 'L1*d2', 'L2*L2', 'L2*e', 'L2*v', 'L2*d1', 'e*e', 'e*v', 'e*d1', 'e*d2', 'v*v', 'v*d1', 'v*d2', 'd1*d1', 'd1*d2', 'd2*d2', 'L1*L1*L1', 'L1*L1*L2', 'L1*L1*e', 'L1*L1*v', 'L1*L1*d2', 'L1*L2*L2', 'L1*L2*e', 'L1*L2*v', 'L1*e*e', 'L1*e*v', 'L1*e*d2', 'L1*v*v', 'L1*v*d2', 'L1*d2*d2', 'L2*L2*L2', 'L2*L2*e', 'L2*L2*v', 'L2*L2*d1', 'L2*e*e', 'L2*e*v', 'L2*e*d1', 'L2*v*v', 'L2*v*d1', 'L2*d1*d1', 'e*e*e', 'e*e*v', 'e*e*d1', 'e*e*d2', 'e*v*v', 'e*v*d1', 'e*v*d2', 'e*d1*d1', 'e*d1*d2', 'e*d2*d2', 'v*v*v', 'v*v*d1', 'v*v*d2', 'v*d1*d1', 'v*d1*d2', 'v*d2*d2', 'd1*d1*d1', 'd1*d1*d2', 'd1*d2*d2', 'd2*d2*d2']
