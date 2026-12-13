@@ -1,0 +1,61 @@
+P* = [2.15871343e-03 7.16720328e-05 8.62047542e-01 1.35722072e-01]
+(A) local: lambda_min(-(MA+A^TM))>=1.0000e+00, |M|<=3.2781e+00, C<=3.3476e+00 -> ball |h|<4.5107e-02; level r=1.2300e-04
+compiled 0.2193737030029297 s
+box [-200.0, -200.0, 0.0, 0.13478269659741082] [0.0, 0.0, 20.0, 1.5]
+face00 it 0: open 2 {'outside': np.int64(0), 'ball': 0, 'neg': 0} 0s
+face00 it 4: open 2 {'outside': np.int64(4), 'ball': 0, 'neg': 0} 0s
+face00 it 8: open 16 {'outside': np.int64(6), 'ball': 0, 'neg': 0} 0s
+face00 it 12: open 128 {'outside': np.int64(70), 'ball': 0, 'neg': 0} 0s
+face var0 lo: W>L verified {'outside': np.int64(582), 'ball': 0, 'neg': 0}
+face10 it 0: open 2 {'outside': np.int64(0), 'ball': 0, 'neg': 0} 0s
+face10 it 4: open 2 {'outside': np.int64(4), 'ball': 0, 'neg': 0} 0s
+face10 it 8: open 16 {'outside': np.int64(6), 'ball': 0, 'neg': 0} 0s
+face var1 lo: W>L verified {'outside': np.int64(73), 'ball': 0, 'neg': 0}
+face01 it 0: open 2 {'outside': np.int64(0), 'ball': 0, 'neg': 0} 0s
+face01 it 4: open 2 {'outside': np.int64(4), 'ball': 0, 'neg': 0} 0s
+face01 it 8: open 16 {'outside': np.int64(6), 'ball': 0, 'neg': 0} 0s
+face01 it 12: open 192 {'outside': np.int64(38), 'ball': 0, 'neg': 0} 0s
+face01 it 16: open 1536 {'outside': np.int64(422), 'ball': 0, 'neg': 0} 0s
+face01 it 20: open 8192 {'outside': np.int64(2470), 'ball': 0, 'neg': 0} 0s
+face var0 hi: W>L verified {'outside': np.int64(10662), 'ball': 0, 'neg': 0}
+face var1 hi: W>L verified {'outside': np.int64(1), 'ball': 0, 'neg': 0}
+face21 it 0: open 2 {'outside': np.int64(0), 'ball': 0, 'neg': 0} 0s
+face21 it 4: open 14 {'outside': np.int64(5), 'ball': 0, 'neg': 0} 0s
+face21 it 8: open 62 {'outside': np.int64(37), 'ball': 0, 'neg': 0} 0s
+face21 it 12: open 430 {'outside': np.int64(120), 'ball': 0, 'neg': 0} 0s
+face21 it 16: open 1322 {'outside': np.int64(1705), 'ball': 0, 'neg': 0} 0s
+face21 it 20: open 948 {'outside': np.int64(5704), 'ball': 0, 'neg': 0} 0s
+face21 it 24: open 3666 {'outside': np.int64(8046), 'ball': 0, 'neg': 0} 0s
+face var2 hi: W>L verified {'outside': np.int64(11712), 'ball': 0, 'neg': 0}
+face31 it 0: open 2 {'outside': np.int64(0), 'ball': 0, 'neg': 0} 0s
+face31 it 4: open 14 {'outside': np.int64(5), 'ball': 0, 'neg': 0} 0s
+face31 it 8: open 62 {'outside': np.int64(37), 'ball': 0, 'neg': 0} 0s
+face31 it 12: open 504 {'outside': np.int64(129), 'ball': 0, 'neg': 0} 0s
+face31 it 16: open 3074 {'outside': np.int64(1283), 'ball': 0, 'neg': 0} 0s
+face31 it 20: open 846 {'outside': np.int64(9753), 'ball': 0, 'neg': 0} 0s
+face31 it 24: open 6036 {'outside': np.int64(11102), 'ball': 0, 'neg': 0} 0s
+face var3 hi: W>L verified {'outside': np.int64(20080), 'ball': 0, 'neg': 0}
+main it 0: open 2 {'outside': np.int64(0), 'ball': np.int64(0), 'neg': np.int64(0)} 0s
+main it 4: open 14 {'outside': np.int64(4), 'ball': np.int64(0), 'neg': np.int64(1)} 0s
+main it 8: open 54 {'outside': np.int64(28), 'ball': np.int64(0), 'neg': np.int64(7)} 0s
+main it 12: open 450 {'outside': np.int64(104), 'ball': np.int64(0), 'neg': np.int64(18)} 0s
+main it 16: open 3530 {'outside': np.int64(645), 'ball': np.int64(0), 'neg': np.int64(71)} 0s
+main it 20: open 19198 {'outside': np.int64(8658), 'ball': np.int64(0), 'neg': np.int64(599)} 1s
+main it 24: open 18660 {'outside': np.int64(73436), 'ball': np.int64(0), 'neg': np.int64(2353)} 4s
+main it 28: open 122632 {'outside': np.int64(94719), 'ball': np.int64(0), 'neg': np.int64(11624)} 8s
+main it 29: open 227212 {'outside': np.int64(97114), 'ball': np.int64(0), 'neg': np.int64(18255)} 13s
+main it 30: open 289164 {'outside': np.int64(177494), 'ball': np.int64(0), 'neg': np.int64(20505)} 17s
+main it 32: open 76712 {'outside': np.int64(439455), 'ball': np.int64(0), 'neg': np.int64(31890)} 21s
+main it 34: open 113728 {'outside': np.int64(459448), 'ball': np.int64(0), 'neg': np.int64(75475)} 24s
+main it 35: open 142544 {'outside': np.int64(468966), 'ball': np.int64(0), 'neg': np.int64(108413)} 27s
+main it 36: open 231486 {'outside': np.int64(469611), 'ball': np.int64(0), 'neg': np.int64(134569)} 30s
+main it 40: open 48952 {'outside': np.int64(475431), 'ball': np.int64(0), 'neg': np.int64(392226)} 40s
+main it 44: open 36500 {'outside': np.int64(476547), 'ball': np.int64(0), 'neg': np.int64(460435)} 44s
+main it 48: open 38854 {'outside': np.int64(476586), 'ball': np.int64(0), 'neg': np.int64(505731)} 46s
+main it 52: open 42768 {'outside': np.int64(476586), 'ball': np.int64(1), 'neg': np.int64(554922)} 49s
+main it 56: open 50808 {'outside': np.int64(476586), 'ball': np.int64(115), 'neg': np.int64(608809)} 52s
+main it 60: open 48484 {'outside': np.int64(476586), 'ball': np.int64(551), 'neg': np.int64(672234)} 55s
+main it 64: open 36848 {'outside': np.int64(476586), 'ball': np.int64(1837), 'neg': np.int64(732047)} 58s
+main it 68: open 4894 {'outside': np.int64(476586), 'ball': np.int64(3094), 'neg': np.int64(773418)} 59s
+MAIN {'outside': np.int64(476586), 'ball': np.int64(3141), 'neg': np.int64(778265)} open 0
+CERTIFIED
