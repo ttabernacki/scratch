@@ -10,6 +10,7 @@ src=open('lp_lyap.py').read().split("tag=sys.argv")[0]; argv0=sys.argv; sys.argv
 wK=np.load('cert_W_N1.npy'); Wfun=lambda S: np.array(FE(S.T),dtype=float).T@wK
 eps0=0.001; Imax=1+eps0; V0=N/dV; Vmin=V0*0.999; Vmax=(N+al*dI*Imax)/dV*1.001; Emax=c*Imax/dE*1.001
 kap=Vmin/(2*(dI+1)); a_=1-V0
+KG=1000.0; CG=KG*np.log(Imax)+(c+KG*Vmax/kap)/(dE+KG)+1.0  # absorbing cut E+KG*lnI<=CG
 Us,Is,Es,Vs=sp.symbols('U I E V',real=True); e=Es/Emax; v=Vs/Vmax
 mons=[]
 for d_ in range(1,DEGP+1):
@@ -36,6 +37,7 @@ def boxsamp(n):
         u=rng.uniform(lo[k],hi[k],n); lg=np.exp(rng.uniform(np.log(max(lo[k],1e-12*hi[k])),np.log(hi[k]),n))
         S[:,k]=np.where(rng.random(n)<.5,u,lg)
     S=S[(S[:,0]+S[:,1]<=Imax)&(S[:,1]>=kap*S[:,0])]
+    S=S[S[:,2]+KG*np.log(np.maximum(S[:,1],1e-300))<=CG]
     keep=np.ones(len(S),bool); pos=(S[:,0]>0)&(S[:,1]>0); keep[pos]=Wfun(S[pos])>Lk-0.5
     return S[keep]
 def traj(n):

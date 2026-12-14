@@ -1,3 +1,15 @@
 21 features
 34 features
 train (232205, 4)
+it 0: t=4.468e-06 n=232205
+   held-out 839962: violations 119
+it 1: t=-0.000e+00 n=232324
+   held-out 840186: violations 840186
+it 2: t=1.049e-06 n=252324
+   held-out 839747: violations 92
+it 3: t=-0.000e+00 n=252416
+   held-out 838684: violations 838684
+it 4: t=-0.000e+00 n=272416
+   held-out 839277: violations 839277
+it 5: t=-0.000e+00 n=292416
+   held-out 839790: violations 839790
